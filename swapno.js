@@ -1,0 +1,19 @@
+    // let a=5;
+    // let b=6;
+    // console.log("before swapping a="+a)
+    // console.log("before swapping b="+b)
+    // let c=a;
+    // a=b;
+    // b=c;
+    // console.log("after swapping a="+a)
+    // console.log("after swapping b="+b)
+    
+    let a=5;
+    let b=6;
+    console.log("before swapping a="+a)
+    console.log("before swapping b="+b)
+    a=a+b;
+    b=a-b;
+    a=a-b;
+    console.log("after swapping a="+a)
+    console.log("after swapping b="+b)
